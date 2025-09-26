@@ -1,0 +1,7 @@
+amanpulo-booking/
+ ├── server.js
+ ├── .env
+ ├── models/
+ │    └── Booking.js
+ └── public/
+      └── index.html
